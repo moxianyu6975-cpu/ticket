@@ -1,0 +1,36 @@
+{
+  "platform": "maoyan",
+  "target_url": "https://www.maoyan.com/",
+  "user_data_dir": ".browser-profile/maoyan",
+  "headless": false,
+  "poll_interval_ms": 120,
+  "max_runtime_sec": 600,
+  "flow_mode": "auto",
+  "target_date": "",
+  "target_price": "",
+  "buyer_names": [],
+  "stop_before_submit": true,
+  "auto_submit": false,
+  "custom_buy_keywords": [],
+  "buy_keywords": [
+    "立即购买",
+    "立即购票",
+    "特惠选座",
+    "选座",
+    "购票",
+    "购买",
+    "抢购",
+    "预订"
+  ],
+  "submit_keywords": [
+    "提交订单",
+    "确认订单",
+    "确认提交",
+    "去支付"
+  ],
+  "payment_keywords": [
+    "收银台",
+    "支付",
+    "付款"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "mobile",
+  "platform": "damai",
+  "appium_server_url": "http://127.0.0.1:4723",
+  "search_keyword": "演出关键词",
+  "target_city": "城市名",
+  "target_dates": ["日期1"],
+  "target_prices": ["价格档位"],
+  "price_index": 0,
+  "buyer_names": ["观演人1"],
+  "stop_before_submit": true,
+  "auto_submit": false,
+  "submit_mode": "manual_submit",
+  "device_name": "",
+  "platform_version": "",
+  "max_retries": 3
+}

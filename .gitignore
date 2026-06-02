@@ -1,0 +1,33 @@
+# Personal config files with real names/URLs
+config/*.local.json
+
+# Browser persistent context
+.browser-profile/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Cookie/session files (defense-in-depth)
+*.pkl
+*.cookie
+*.session
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude Code
+.claude/
